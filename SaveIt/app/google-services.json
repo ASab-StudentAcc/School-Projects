@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156312299074",
+    "project_id": "saveit-abfa3",
+    "storage_bucket": "saveit-abfa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156312299074:android:8ffb22e67bd4ab00eb2fdb",
+        "android_client_info": {
+          "package_name": "com.example.saveit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFCHRLpJYJNsrCjKaTuVR98o6xwrnnbfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
