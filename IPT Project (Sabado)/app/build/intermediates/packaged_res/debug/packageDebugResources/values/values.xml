@@ -16,6 +16,12 @@
     <color name="teal_700">#FF018786</color>
     <color name="white">#FFFFFFFF</color>
     <string name="app_name">Project_1 (Assignment 1_Sabado)</string>
+    <string name="gcm_defaultSenderId" translatable="false">254654209564</string>
+    <string name="google_api_key" translatable="false">AIzaSyA5RTH9Cm5Q-j4jUR2KkqrAAzwNqLwDJp0</string>
+    <string name="google_app_id" translatable="false">1:254654209564:android:1bada4f4851210919509d9</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA5RTH9Cm5Q-j4jUR2KkqrAAzwNqLwDJp0</string>
+    <string name="google_storage_bucket" translatable="false">crossian-student-portal.firebasestorage.app</string>
     <string name="hello_android">Hello Android!</string>
+    <string name="project_id" translatable="false">crossian-student-portal</string>
     <style name="Theme.Project_1Assignment1_Sabado" parent="Theme.Material3.DayNight.NoActionBar"/>
 </resources>

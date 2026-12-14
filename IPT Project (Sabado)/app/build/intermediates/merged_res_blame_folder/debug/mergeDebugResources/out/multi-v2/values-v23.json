@@ -1,40 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-35:/values-v23/values-v23.xml",
+            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-48:/values-v23/values-v23.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.5.0\\transforms\\54ee3145ac5a124e9f048b790d533dbc\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endLines": "4",
-                        "endColumns": "12",
-                        "endOffsets": "200"
-                    },
-                    "to": {
-                        "startLines": "50",
-                        "startColumns": "4",
-                        "startOffsets": "3232",
-                        "endLines": "52",
-                        "endColumns": "12",
-                        "endOffsets": "3377"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.5.0\\transforms\\f947fedeabc9600f08550533bbe120d1\\transformed\\appcompat-1.8.0\\res\\values-v23\\values-v23.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,190,325,400,487,1225,1975,2094,2221,2443,2667,2782,2889,3002",
-                        "endLines": "2,3,4,5,19,33,34,35,38,42,43,44,45,49",
-                        "endColumns": "134,134,74,86,12,12,118,126,12,12,114,106,112,12",
-                        "endOffsets": "185,320,395,482,1220,1970,2089,2216,2438,2662,2777,2884,2997,3227"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.5.0\\transforms\\058b32bbc6d9a5670c98b8005819be27\\transformed\\material-1.14.0\\res\\values-v23\\values-v23.xml",
+                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.6.0\\transforms\\d58640ead3e66c87517f8dfea987c1e0\\transformed\\material-1.14.0\\res\\values-v23\\values-v23.xml",
                     "from": {
                         "startLines": "2,5,9,13,16,19,22,26",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -50,6 +20,36 @@
                         "endLines": "55,59,63,66,69,72,76,80",
                         "endColumns": "10,10,10,10,10,10,10,10",
                         "endOffsets": "3593,3735,3896,4106,4309,4511,4776,5049"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.6.0\\transforms\\c3e565ad4ffdb27fc4a9c49eeb5e0715\\transformed\\appcompat-1.8.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,190,325,400,487,1225,1975,2094,2221,2443,2667,2782,2889,3002",
+                        "endLines": "2,3,4,5,19,33,34,35,38,42,43,44,45,49",
+                        "endColumns": "134,134,74,86,12,12,118,126,12,12,114,106,112,12",
+                        "endOffsets": "185,320,395,482,1220,1970,2089,2216,2438,2662,2777,2884,2997,3227"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.6.0\\transforms\\a5d40a1fd892e349744dc658eabb8965\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "200"
+                    },
+                    "to": {
+                        "startLines": "50",
+                        "startColumns": "4",
+                        "startOffsets": "3232",
+                        "endLines": "52",
+                        "endColumns": "12",
+                        "endOffsets": "3377"
                     }
                 }
             ]

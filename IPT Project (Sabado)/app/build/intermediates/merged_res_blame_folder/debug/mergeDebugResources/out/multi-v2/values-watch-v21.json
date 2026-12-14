@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-35:/values-watch-v21/values-watch-v21.xml",
+            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-48:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.5.0\\transforms\\f947fedeabc9600f08550533bbe120d1\\transformed\\appcompat-1.8.0\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.6.0\\transforms\\c3e565ad4ffdb27fc4a9c49eeb5e0715\\transformed\\appcompat-1.8.0\\res\\values-watch-v21\\values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",

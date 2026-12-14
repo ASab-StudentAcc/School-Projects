@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-35:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "com.example.project_1assignment1_sabado.app-mergeDebugResources-48:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.5.0\\transforms\\058b32bbc6d9a5670c98b8005819be27\\transformed\\material-1.14.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
+                    "source": "C:\\Users\\Mico\\.gradle\\caches\\9.6.0\\transforms\\d58640ead3e66c87517f8dfea987c1e0\\transformed\\material-1.14.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
